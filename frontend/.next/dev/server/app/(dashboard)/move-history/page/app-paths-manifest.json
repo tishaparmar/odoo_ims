@@ -1,0 +1,3 @@
+{
+  "/(dashboard)/move-history/page": "app/(dashboard)/move-history/page.js"
+}

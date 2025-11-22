@@ -1,0 +1,1908 @@
+[00:00:01.423] Server  LOG      ✓ Ready in 918ms
+[00:00:07.228] Server  LOG      ○ Compiling / ...
+[00:00:14.034] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:14.040] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:14.049] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:14.065] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:14.125] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:14.128] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:14.130] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:14.514] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:14.924] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:14.924] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:14.924] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:14.924] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:14.924] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:14.924] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:14.924] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:14.924] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:14.924] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:14.924] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:14.924] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:14.924] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:14.924] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:14.924] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:15.055] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:15.055] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:15.055] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763798388874}
+[00:00:27.673] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/receipts color: rgb(120, 120, 120) color: inherit {"dp":"/receipts","o":"http://localhost:3000/receipts","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763798401484}
+[00:00:30.812] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/deliveries color: rgb(120, 120, 120) color: inherit {"dp":"/deliveries","o":"http://localhost:3000/deliveries","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763798404614}
+[00:00:33.781] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/transfers color: rgb(120, 120, 120) color: inherit {"dp":"/transfers","o":"http://localhost:3000/transfers","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763798407581}
+[00:00:36.052] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/adjustments color: rgb(120, 120, 120) color: inherit {"dp":"/adjustments","o":"http://localhost:3000/adjustments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763798409866}
+[00:00:43.637] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:43.637] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:43.637] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:43.637] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:43.637] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:43.637] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:43.637] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:43.637] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:43.638] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:43.638] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:43.638] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:43.638] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:43.638] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:43.638] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:43.638] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763798417324}
+[00:00:49.566] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:49.708] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:49.708] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/login","route":"/login"}
+[00:00:49.708] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763798423528}
+[00:01:17.165] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/signup color: rgb(120, 120, 120) color: inherit {"dp":"/signup","o":"http://localhost:3000/signup","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763798450956}
+[00:42:44.341] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:42:44.546] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:42:44.546] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/signup","route":"/signup"}
+[00:42:44.546] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/signup color: rgb(120, 120, 120) color: inherit {"dp":"/signup","o":"http://localhost:3000/signup","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763800938368}
+[00:42:56.972] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:42:57.119] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:42:57.119] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/signup","route":"/signup"}
+[00:42:57.119] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/signup color: rgb(120, 120, 120) color: inherit {"dp":"/signup","o":"http://localhost:3000/signup","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763800950940}
+[00:43:12.005] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763800965819}
+[00:43:19.314] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:43:19.314] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:43:19.314] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:43:19.314] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:43:19.314] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:43:19.314] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:43:19.314] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:43:19.314] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:43:19.314] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:43:19.314] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:43:19.314] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:43:19.314] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:43:19.314] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:43:19.314] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:43:19.314] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763800972940}
+[00:58:05.962] Server  LOG      ✓ Compiled in 276ms
+[00:58:59.095] Server  LOG        Reload env: .env.local
+[00:59:01.651] Server  LOG        Reload env: .env.local
+[00:59:02.392] Server  LOG      ✓ Compiled in 585ms
+[01:00:28.046] Server  LOG      ✓ Compiled in 135ms
+[01:06:13.351] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:06:13.361] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:06:13.373] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:06:13.382] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:06:13.451] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:06:13.456] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:06:13.460] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:06:13.814] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:06:14.440] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:06:14.440] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:06:14.440] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:06:14.440] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:06:14.440] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:06:14.440] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:06:14.440] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:06:14.440] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:06:14.440] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:06:14.440] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:06:14.440] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:06:14.440] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:06:14.440] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:06:14.440] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:06:14.440] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:06:14.440] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[01:06:14.440] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763802348248}
+[01:06:43.847] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:06:43.999] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:06:43.999] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/login","route":"/login"}
+[01:06:43.999] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763802377816}
+[01:06:54.272] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:06:54.488] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:06:54.488] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/signup","route":"/signup"}
+[01:06:54.488] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/signup color: rgb(120, 120, 120) color: inherit {"dp":"/signup","o":"http://localhost:3000/signup","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763802388307}
+[01:21:30.846] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:21:31.125] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:21:31.125] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/signup","route":"/signup"}
+[01:21:31.125] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/signup color: rgb(120, 120, 120) color: inherit {"dp":"/signup","o":"http://localhost:3000/signup","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763803264945}
+[01:24:21.366] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763803435175}
+[01:24:46.960] Browser ERROR   uncaughtError: Error: Objects are not valid as a React child (found: object with keys {type, loc, msg, input}). If you meant to render a collection of children, use an array instead.
+[01:25:50.188] Server  LOG      ✓ Compiled in 220ms
+[01:25:51.000] Browser ERROR   ./components/auth/login-form.tsx:50:7
+Parsing ecmascript source code failed
+  48 |     } catch (err) {
+  49 |       setError("Network error. Check backend.");
+> 50 |     } finally {
+     |       ^^^^^^^
+  51 |       setLoading(false);
+  52 |     }
+  53 |   };
+
+Expected a semicolon
+
+Import trace:
+  Server Component:
+    ./components/auth/login-form.tsx
+    ./app/(auth)/login/page.tsx
+[01:25:52.646] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[01:25:52.655] Server  LOG      ✓ Compiled in 83ms
+[01:25:53.089] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:25:54.012] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:25:54.012] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/login","route":"/login"}
+[01:25:54.012] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763803527344}
+[01:26:15.228] Server  LOG      ✓ Compiled in 111ms
+[01:27:48.493] Server  LOG      ✓ Compiled in 88ms
+[01:27:58.660] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:27:58.800] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:27:58.800] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/login","route":"/login"}
+[01:27:58.800] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763803652621}
+[01:36:20.714] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:36:20.887] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:36:20.887] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/login","route":"/login"}
+[01:36:20.887] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763804154708}
+[01:38:03.592] Server  LOG      ✓ Compiled in 101ms
+[01:38:03.996] Browser ERROR   ./components/auth/login-form.tsx:57:7
+Parsing ecmascript source code failed
+  55 |
+  56 |       router.push("/dashboard");
+> 57 |     } catch (err) {
+     |       ^^^^^
+  58 |       setError("Network error. Check backend.");
+  59 |     } finally {
+  60 |       setLoading(false);
+
+Expected a semicolon
+
+Import trace:
+  Server Component:
+    ./components/auth/login-form.tsx
+    ./app/(auth)/login/page.tsx
+[01:38:09.572] Server  LOG      ✓ Compiled in 80ms
+[01:38:10.010] Browser ERROR   ./components/auth/login-form.tsx:27:19
+Parsing ecmascript source code failed
+  25 |       headers: { "Content-Type": "application/json" },
+  26 |       body: JSON.stringify({
+> 27 |         login_id: ,   // IMPORTANT (login_id not email)
+     |                   ^
+  28 |         password,
+  29 |       }),
+  30 |     });
+
+Expression expected
+
+Import trace:
+  Server Component:
+    ./components/auth/login-form.tsx
+    ./app/(auth)/login/page.tsx
+[01:38:17.940] Server  LOG      ✓ Compiled in 95ms
+[01:38:18.993] Browser ERROR   ./components/auth/login-form.tsx:57:7
+Parsing ecmascript source code failed
+  55 |
+  56 |       router.push("/dashboard");
+> 57 |     } catch (err) {
+     |       ^^^^^
+  58 |       setError("Network error. Check backend.");
+  59 |     } finally {
+  60 |       setLoading(false);
+
+Expected a semicolon
+
+Import trace:
+  Server Component:
+    ./components/auth/login-form.tsx
+    ./app/(auth)/login/page.tsx
+[01:38:22.002] Browser ERROR   ./components/auth/login-form.tsx:57:7
+Parsing ecmascript source code failed
+  55 |
+  56 |       router.push("/dashboard");
+> 57 |     } catch (err) {
+     |       ^^^^^
+  58 |       setError("Network error. Check backend.");
+  59 |     } finally {
+  60 |       setLoading(false);
+
+Expected a semicolon
+
+Import trace:
+  Server Component:
+    ./components/auth/login-form.tsx
+    ./app/(auth)/login/page.tsx
+[01:40:01.796] Server  LOG      ✓ Compiled in 100ms
+[01:40:09.890] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:40:10.067] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:40:10.067] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/login","route":"/login"}
+[01:40:10.067] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763804383887}
+[01:40:17.109] Browser LOG     LOGIN RESPONSE: {"data":{"tokens":{"access":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMTYyNDk3MS05ZDFiLTRhYzMtYjFiYy01NDliMTkwZTQxMTciLCJyb2xlIjoiSU5WRU5UT1JZX01BTkFHRVIiLCJleHAiOjE3NjM4MDUyOTAsImlhdCI6MTc2MzgwNDM5MH0.5g5FMeGLrVeFhsSv5Hq_8MqCcZ_d7DP239iDTA9aeLw","refresh":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMTYyNDk3MS05ZDFiLTRhYzMtYjFiYy01NDliMTkwZTQxMTciLCJleHAiOjE3NjQ0MDkxOTAsImlhdCI6MTc2MzgwNDM5MCwidHlwZSI6InJlZnJlc2gifQ.NeM_5nGS7LdcWrgWiGEbMHUttCAnEIKiEj1mJH2Eo9M"},"user":{"email":"mahi.gandhi23@spit.ac.in","id":"01624971-9d1b-4ac3-b1bc-549b190e4117","login_id":"User123","phone":null,"role":"INVENTORY_MANAGER"}},"error":null,"success":true}
+[01:40:17.110] Browser ERROR   LOGIN ERROR: {}
+[01:42:22.439] Server  LOG      ✓ Compiled in 97ms
+[01:42:27.633] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:42:27.779] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:42:27.779] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/login","route":"/login"}
+[01:42:27.779] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763804521591}
+[01:42:37.210] Browser LOG     🔍 LOGIN RESPONSE: {"data":{"tokens":{"access":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMTYyNDk3MS05ZDFiLTRhYzMtYjFiYy01NDliMTkwZTQxMTciLCJyb2xlIjoiSU5WRU5UT1JZX01BTkFHRVIiLCJleHAiOjE3NjM4MDU0MzEsImlhdCI6MTc2MzgwNDUzMX0.di1FklrsvCZCOhYC2z9Yw5HwTVSHEVezdGW8iNWfJiY","refresh":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMTYyNDk3MS05ZDFiLTRhYzMtYjFiYy01NDliMTkwZTQxMTciLCJleHAiOjE3NjQ0MDkzMzEsImlhdCI6MTc2MzgwNDUzMSwidHlwZSI6InJlZnJlc2gifQ.1L29OXLrDdQgYFSN_NlhwPp3Xb0e6I3WJd5_dV8kVvY"},"user":{"email":"mahi.gandhi23@spit.ac.in","id":"01624971-9d1b-4ac3-b1bc-549b190e4117","login_id":"User123","phone":null,"role":"INVENTORY_MANAGER"}},"error":null,"success":true}
+[01:43:28.861] Server  LOG      ✓ Compiled in 107ms
+[01:43:37.970] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:43:38.099] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:43:38.099] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/login","route":"/login"}
+[01:43:38.099] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763804591920}
+[01:44:15.440] Browser LOG     🔍 LOGIN RESPONSE RAW: {"data":{"tokens":{"access":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMTYyNDk3MS05ZDFiLTRhYzMtYjFiYy01NDliMTkwZTQxMTciLCJyb2xlIjoiSU5WRU5UT1JZX01BTkFHRVIiLCJleHAiOjE3NjM4MDU0OTksImlhdCI6MTc2MzgwNDU5OX0.FP4qxgFxHzmQrHx4TqZewoP0ToHfWAPlVJd2besSeJ0","refresh":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMTYyNDk3MS05ZDFiLTRhYzMtYjFiYy01NDliMTkwZTQxMTciLCJleHAiOjE3NjQ0MDkzOTksImlhdCI6MTc2MzgwNDU5OSwidHlwZSI6InJlZnJlc2gifQ.V3_3zLMP4fYiWtz0cNvf7CWWbL_8cfTsXDR8vvPl5-w"},"user":{"email":"mahi.gandhi23@spit.ac.in","id":"01624971-9d1b-4ac3-b1bc-549b190e4117","login_id":"User123","phone":null,"role":"INVENTORY_MANAGER"}},"error":null,"success":true}
+[01:46:16.909] Server  LOG      ✓ Compiled in 90ms
+[01:46:37.618] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:46:37.762] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:46:37.762] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/login","route":"/login"}
+[01:46:37.762] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763804771582}
+[01:46:47.907] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:46:48.038] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:46:48.038] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/dashboard","route":"/dashboard"}
+[01:46:48.038] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763804781849}
+[01:46:52.202] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:46:52.347] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:46:52.347] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/login","route":"/login"}
+[01:46:52.347] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763804786167}
+[01:46:56.565] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763804790381}
+[01:48:51.035] Server  LOG      ✓ Compiled in 97ms
+[01:51:31.178] Server  LOG      ✓ Compiled in 86ms
+[01:51:56.560] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:51:56.811] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:51:56.812] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/verify-otp","route":"/verify-otp"}
+[01:51:56.812] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763805090631}
+[01:51:59.804] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/forgot-password color: rgb(120, 120, 120) color: inherit {"dp":"/forgot-password","o":"http://localhost:3000/forgot-password","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763805093623}
+[01:52:03.413] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763805097231}
+[01:52:05.920] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763805099735}
+[01:56:30.259] Server  LOG      ✓ Compiled in 91ms
+[01:56:59.671] Server  LOG      ✓ Compiled in 121ms
+[01:57:10.464] Server  LOG      ✓ Compiled in 134ms
+[01:57:38.370] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763805432167}
+[01:57:38.836] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/forgot-password color: rgb(120, 120, 120) color: inherit {"dp":"/forgot-password","o":"http://localhost:3000/forgot-password","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763805432631}
+[01:57:40.275] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763805434066}
+[01:57:42.880] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:57:43.074] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:57:43.074] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/login","route":"/login"}
+[01:57:43.074] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763805436892}
+[01:57:46.019] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763805439840}
+[01:57:48.039] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763805441833}
+[01:57:58.694] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp?email=undefined&mode=login color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp?email=undefined&mode=login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763805452512}
+[01:59:00.313] Server  LOG      ✓ Compiled in 82ms
+[01:59:06.980] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:59:07.122] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:59:07.122] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/verify-otp","route":"/verify-otp"}
+[01:59:07.122] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp?email=undefined&mode=login color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp?email=undefined&mode=login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763805520943}
+[01:59:09.506] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763805523323}
+[02:00:29.804] Server  LOG      ✓ Compiled in 83ms
+[02:04:52.845] Server  LOG      ✓ Compiled in 86ms
+[02:05:04.373] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:05:04.578] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:05:04.578] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/login","route":"/login"}
+[02:05:04.578] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763805878396}
+[02:05:11.985] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:05:12.117] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:05:12.117] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/dashboard","route":"/dashboard"}
+[02:05:12.117] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763805885932}
+[02:05:15.563] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:05:15.693] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:05:15.693] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/dashboard","route":"/dashboard"}
+[02:05:15.693] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763805889505}
+[02:05:26.350] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:05:26.356] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:05:26.364] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:05:26.370] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:05:26.417] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:05:26.421] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:05:26.424] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:05:26.723] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:05:27.181] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:05:27.182] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:05:27.182] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:05:27.182] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:05:27.182] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:05:27.182] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:05:27.182] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:05:27.182] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:05:27.182] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:05:27.182] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:05:27.182] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:05:27.182] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:05:27.182] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:05:27.182] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:05:27.307] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:05:27.307] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[02:05:27.307] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763805901120}
+[02:05:37.194] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:05:37.340] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:05:37.340] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/login","route":"/login"}
+[02:05:37.340] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763805911162}
+[02:06:12.422] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/forgot-password color: rgb(120, 120, 120) color: inherit {"dp":"/forgot-password","o":"http://localhost:3000/forgot-password","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763805946242}
+[02:06:25.650] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp?email=mahigandhi2005@gmail.com&mode=reset color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp?email=mahigandhi2005@gmail.com&mode=reset","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763805959468}
+[02:17:36.939] Browser ERROR   unhandledRejection: TypeError: Cannot read properties of null (reading 'reset_token')
+[02:18:10.129] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/forgot-password color: rgb(120, 120, 120) color: inherit {"dp":"/forgot-password","o":"http://localhost:3000/forgot-password","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763806663946}
+[02:18:11.566] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763806665369}
+[02:18:13.521] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:18:13.685] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:18:13.685] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/login","route":"/login"}
+[02:18:13.685] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763806667507}
+[02:18:15.291] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763806669112}
+[02:18:18.127] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763806671932}
+[02:18:20.605] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/forgot-password color: rgb(120, 120, 120) color: inherit {"dp":"/forgot-password","o":"http://localhost:3000/forgot-password","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763806674418}
+[02:18:30.659] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp?email=tisha.parmar23@spit.ac.in&mode=reset color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp?email=tisha.parmar23@spit.ac.in&mode=reset","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763806684476}
+[02:19:41.214] Server  LOG      ✓ Compiled in 77ms
+[02:20:19.288] Server  LOG      ✓ Compiled in 90ms
+[02:20:19.994] Browser ERROR   ./components/auth/verify-otp-form.tsx:78:3
+Parsing ecmascript source code failed
+   76 |   };
+   77 |
+>  78 |   return (
+      |   ^^^^^^^^
+>  79 |     <form onSubmit={handleVerify} className="space-y-4 max-w-md p-6 bg-white border rounded-xl">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  80 |       <p className="text-center">Enter OTP sent to {email}</p>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  81 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  82 |       <div className="flex justify-center">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  83 |         <InputOTP maxLength={6} value={otp} onChange={setOtp}>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  84 |           <InputOTPGroup>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  85 |             <InputOTPSlot index={0} />
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  86 |             <InputOTPSlot index={1} />
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  87 |             <InputOTPSlot index={2} />
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  88 |           </InputOTPGroup>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  89 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  90 |           <InputOTPSeparator />
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  91 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  92 |           <InputOTPGroup>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  93 |             <InputOTPSlot index={3} />
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  94 |             <InputOTPSlot index={4} />
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  95 |             <InputOTPSlot index={5} />
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  96 |           </InputOTPGroup>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  97 |         </InputOTP>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  98 |       </div>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  99 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 100 |       {error && <p className="text-red-600 text-center">{error}</p>}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 101 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 102 |       <Button className="w-full">Verify OTP</Button>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 103 |     </form>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 104 |   );
+      | ^^^^^
+  105 | }
+  106 |
+
+Return statement is not allowed here
+
+Import trace:
+  Server Component:
+    ./components/auth/verify-otp-form.tsx
+    ./app/(auth)/verify-otp/page.tsx
+[02:20:41.273] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/forgot-password color: rgb(120, 120, 120) color: inherit {"dp":"/forgot-password","o":"http://localhost:3000/forgot-password","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763806815086}
+[02:20:57.793] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp?email=samarth.dave23@spit.ac.in&mode=reset color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp?email=samarth.dave23@spit.ac.in&mode=reset","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763806831612}
+[02:21:26.452] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/forgot-password color: rgb(120, 120, 120) color: inherit {"dp":"/forgot-password","o":"http://localhost:3000/forgot-password","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763806860268}
+[02:21:39.746] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp?email=mahi.gandhi23@spit.ac.in&mode=reset color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp?email=mahi.gandhi23@spit.ac.in&mode=reset","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763806873560}
+[02:22:58.993] Server  LOG      ✓ Compiled in 163ms
+[02:22:59.992] Browser ERROR   ./app/(auth)/login/page.tsx:3:1
+Export LoginForm doesn't exist in target module
+  1 | "use client";
+  2 |
+> 3 | import { LoginForm } from "@/components/auth/login-form";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import Link from "next/link";
+  5 |
+  6 | export default function LoginPage() {
+
+The export LoginForm was not found in module [project]/components/auth/login-form.tsx [app-client] (ecmascript).
+Did you mean to import VerifyOtpForm?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/(auth)/login/page.tsx [Client Component Browser]
+    ./app/(auth)/login/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/(auth)/login/page.tsx [Client Component SSR]
+    ./app/(auth)/login/page.tsx [Server Component]
+[02:22:59.992] Browser ERROR   ./app/(auth)/login/page.tsx:3:1
+Export LoginForm doesn't exist in target module
+  1 | "use client";
+  2 |
+> 3 | import { LoginForm } from "@/components/auth/login-form";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import Link from "next/link";
+  5 |
+  6 | export default function LoginPage() {
+
+The export LoginForm was not found in module [project]/components/auth/login-form.tsx [app-ssr] (ecmascript).
+Did you mean to import VerifyOtpForm?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/(auth)/login/page.tsx [Client Component Browser]
+    ./app/(auth)/login/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/(auth)/login/page.tsx [Client Component SSR]
+    ./app/(auth)/login/page.tsx [Server Component]
+[02:23:31.443] Server  LOG      ✓ Compiled in 93ms
+[02:23:33.490] Server  LOG      ✓ Compiled in 80ms
+[02:23:33.997] Browser ERROR   ./app/(auth)/login/page.tsx:3:1
+Export LoginForm doesn't exist in target module
+  1 | "use client";
+  2 |
+> 3 | import { LoginForm } from "@/components/auth/login-form";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import Link from "next/link";
+  5 |
+  6 | export default function LoginPage() {
+
+The export LoginForm was not found in module [project]/components/auth/login-form.tsx [app-client] (ecmascript).
+Did you mean to import VerifyOtpForm?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/(auth)/login/page.tsx [Client Component Browser]
+    ./app/(auth)/login/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/(auth)/login/page.tsx [Client Component SSR]
+    ./app/(auth)/login/page.tsx [Server Component]
+[02:23:33.997] Browser ERROR   ./app/(auth)/login/page.tsx:3:1
+Export LoginForm doesn't exist in target module
+  1 | "use client";
+  2 |
+> 3 | import { LoginForm } from "@/components/auth/login-form";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import Link from "next/link";
+  5 |
+  6 | export default function LoginPage() {
+
+The export LoginForm was not found in module [project]/components/auth/login-form.tsx [app-ssr] (ecmascript).
+Did you mean to import VerifyOtpForm?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/(auth)/login/page.tsx [Client Component Browser]
+    ./app/(auth)/login/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/(auth)/login/page.tsx [Client Component SSR]
+    ./app/(auth)/login/page.tsx [Server Component]
+[02:23:42.970] Server  LOG      ✓ Compiled in 81ms
+[02:25:14.174] Browser ERROR   unhandledRejection: TypeError: Failed to fetch
+[02:28:49.928] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/forgot-password color: rgb(120, 120, 120) color: inherit {"dp":"/forgot-password","o":"http://localhost:3000/forgot-password","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763807303736}
+[02:28:50.266] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763807304070}
+[02:28:51.543] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:28:51.713] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:28:51.714] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/login","route":"/login"}
+[02:28:51.714] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763807305535}
+[02:29:00.815] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:29:00.948] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:29:00.948] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/signup","route":"/signup"}
+[02:29:00.948] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/signup color: rgb(120, 120, 120) color: inherit {"dp":"/signup","o":"http://localhost:3000/signup","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763807314770}
+[02:29:07.207] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:29:07.337] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:29:07.338] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/signup","route":"/signup"}
+[02:29:07.338] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/signup color: rgb(120, 120, 120) color: inherit {"dp":"/signup","o":"http://localhost:3000/signup","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763807321158}
+[02:29:55.435] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:29:55.435] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+      <LoadingBoundary name="login/" loading={null}>
+        <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+          <RedirectBoundary>
+            <RedirectErrorBoundary router={{...}}>
+              <InnerLayoutRouter url="/login" tree={[...]} params={{}} cacheNode={{lazyData:null, ...}} ...>
+                <SegmentViewNode type="page" pagePath="(auth)/log...">
+                  <SegmentTrieNode>
+                  <ClientPageRoot Component={function LoginPage} serverProvidedParams={{...}}>
+                    <LoginPage params={Promise} searchParams={Promise}>
+                      <div className="flex flex-...">
+                        <LoginForm>
+                          <form onSubmit={function handleLogin} className="w-full max...">
+                            <div>
+                              <Label>
+                              <Input type="text" placeholder="Enter Logi..." value="" onChange={function onChange} ...>
+                                <input
+                                  type="text"
+                                  data-slot="input"
+                                  className="file:text-foreground placeholder:text-muted-foreground selection:bg-prima..."
+                                  placeholder="Enter Login ID"
+                                  value=""
+                                  onChange={function onChange}
+                                  required={true}
+-                                 fdprocessedid="11ugx"
+                                >
+                            <div>
+                              <Label>
+                              <Input type="password" placeholder="•••••••••" value="" onChange={function onChange} ...>
+                                <input
+                                  type="password"
+                                  data-slot="input"
+                                  className="file:text-foreground placeholder:text-muted-foreground selection:bg-prima..."
+                                  placeholder="•••••••••"
+                                  value=""
+                                  onChange={function onChange}
+                                  required={true}
+-                                 fdprocessedid="y83j4f"
+                                >
+                            <Button disabled={false} className="w-full">
+                              <button
+                                data-slot="button"
+                                className={"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-m..."}
+                                disabled={false}
+-                               fdprocessedid="dkcltq"
+                              >
++                               Login
+                        ...
+                ...
+              ...
+
+[02:29:55.435] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:29:55.435] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/login","route":"/login"}
+[02:29:55.436] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763807368083}
+[02:30:06.087] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:30:06.217] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:30:06.217] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/dashboard","route":"/dashboard"}
+[02:30:06.217] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763807380025}
+[02:30:23.645] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:30:23.773] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:30:23.773] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/login","route":"/login"}
+[02:30:23.773] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763807397595}
+[02:30:31.518] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:30:31.518] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:30:31.518] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:30:31.518] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:30:31.518] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:30:31.518] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:30:31.518] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:30:31.518] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:30:31.518] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:30:31.518] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:30:31.518] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:30:31.518] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:30:31.519] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:30:31.519] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:30:31.519] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763807405143}
+[02:30:34.434] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763807408243}
+[02:30:39.335] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763807413157}
+[02:30:46.461] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763807420263}
+[02:30:48.226] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/forgot-password color: rgb(120, 120, 120) color: inherit {"dp":"/forgot-password","o":"http://localhost:3000/forgot-password","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763807422042}
+[02:31:10.015] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp?email=tisha.parmar23@spit.ac.in&mode=reset color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp?email=tisha.parmar23@spit.ac.in&mode=reset","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763807443825}
+[02:32:14.767] Browser ERROR   unhandledRejection: TypeError: Cannot read properties of null (reading 'reset_token')
+[02:33:52.415] Server  LOG      ✓ Compiled in 87ms
+[02:33:58.952] Browser ERROR   uncaughtError: Error: Objects are not valid as a React child (found: object with keys {message, code}). If you meant to render a collection of children, use an array instead.
+[02:35:05.248] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[02:35:05.261] Server  LOG      ✓ Compiled in 75ms
+[02:35:05.782] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:35:07.003] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <ScrollAndFocusHandler segmentPath={[...]}>
+      <InnerScrollAndFocusHandler segmentPath={[...]} focusAndScrollRef={{apply:false, ...}}>
+        <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+          <LoadingBoundary name="verify-otp/" loading={null}>
+            <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <InnerLayoutRouter url={"/verify-..."} tree={[...]} params={{}} cacheNode={{lazyData:null, ...}} ...>
+                    <SegmentViewNode type="page" pagePath="(auth)/ver...">
+                      <SegmentTrieNode>
+                      <VerifyOtpPage>
+                        <div className="flex w-ful...">
+                          <VerifyOtpForm>
+                            <form onSubmit={function handleVerify} className="space-y-4 ...">
+                              <p>
+                              ...
+                                <Input data-slot="input-otp" containerClassName="flex items..." className="disabled:c..." ...>
+                                  <noscript>
+                                  <div ref={{current:null}} data-input-otp-container={true} style={{position:"...", ...}} ...>
+                                    <InputOTPGroup>
+                                    <InputOTPSeparator>
+                                    <InputOTPGroup>
+                                    <div style={{position:"...", ...}}>
+                                      <input
+                                        autoComplete="one-time-code"
+                                        data-slot="input-otp"
+                                        className="disabled:cursor-not-allowed"
+                                        data-input-otp={true}
+                                        data-input-otp-placeholder-shown={true}
+                                        data-input-otp-mss={null}
+                                        data-input-otp-mse={null}
+                                        inputMode="numeric"
+                                        pattern={undefined}
+                                        aria-placeholder={undefined}
+                                        style={{position:"absolute",inset:0,width:"100%",clipPath:undefined,height:"100%",display:"flex", ...}}
+                                        maxLength={6}
+                                        value=""
+                                        ref={{current:null}}
+                                        onPaste={function Lt.useMemo[Mt]}
+                                        onChange={function Lt.useCallback[st]}
+                                        onMouseOver={function Lt.useMemo[Mt]}
+                                        onMouseLeave={function Lt.useMemo[Mt]}
+                                        onFocus={function Lt.useMemo[Mt]}
+                                        onBlur={function Lt.useMemo[Mt]}
+-                                       fdprocessedid="0udoy9"
+                                      >
+                              <Button className="w-full" type="submit">
+                                <button
+                                  data-slot="button"
+                                  className={"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded..."}
+                                  type="submit"
+-                                 fdprocessedid="glljss"
+                                >
++                                 Verify OTP
+                    ...
+                  ...
+        ...
+
+[02:35:07.004] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:35:07.004] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/verify-otp","route":"/verify-otp"}
+[02:35:07.004] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp?email=tisha.parmar23@spit.ac.in&mode=reset color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp?email=tisha.parmar23@spit.ac.in&mode=reset","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763807679983}
+[02:35:38.290] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/forgot-password color: rgb(120, 120, 120) color: inherit {"dp":"/forgot-password","o":"http://localhost:3000/forgot-password","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763807712100}
+[02:35:53.214] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp?email=tisha.parmar23@spit.ac.in&mode=reset color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp?email=tisha.parmar23@spit.ac.in&mode=reset","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763807727029}
+[02:38:01.276] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:38:01.414] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:38:01.414] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/verify-otp","route":"/verify-otp"}
+[02:38:01.414] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp?email=tisha.parmar23@spit.ac.in&mode=reset color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp?email=tisha.parmar23@spit.ac.in&mode=reset","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763807855233}
+[02:38:18.481] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/forgot-password color: rgb(120, 120, 120) color: inherit {"dp":"/forgot-password","o":"http://localhost:3000/forgot-password","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763807872302}
+[02:38:40.614] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp?email=tisha.parmar23@spit.ac.in&mode=reset color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp?email=tisha.parmar23@spit.ac.in&mode=reset","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763807894430}
+[02:44:55.590] Server  LOG      ✓ Compiled in 88ms
+[02:45:06.192] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:45:06.387] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:45:06.387] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/verify-otp","route":"/verify-otp"}
+[02:45:06.387] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp?email=tisha.parmar23@spit.ac.in&mode=reset color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp?email=tisha.parmar23@spit.ac.in&mode=reset","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808280204}
+[02:45:30.874] Browser LOG     ⬆️ VERIFY OTP REQUEST
+[02:45:30.874] Browser LOG     {"email":"tisha.parmar23@spit.ac.in","otp":"365411","url":"http://localhost:8000/auth/verify-otp"}
+[02:45:31.272] Browser LOG     ⬇️ VERIFY OTP RESPONSE:
+[02:45:31.272] Browser LOG     Status: 200
+[02:45:31.272] Browser LOG     Response JSON: {"data":null,"error":{"code":"OTP_EXPIRED","message":"OTP has expired"},"success":false}
+[02:45:31.272] Browser LOG     ❌ ERROR: {"data":null,"error":{"code":"OTP_EXPIRED","message":"OTP has expired"},"success":false}
+[02:47:05.112] Browser LOG     ⬆️ VERIFY OTP REQUEST
+[02:47:05.112] Browser LOG     {"email":"tisha.parmar23@spit.ac.in","otp":"365411","url":"http://localhost:8000/auth/verify-otp"}
+[02:47:05.510] Browser LOG     ⬇️ VERIFY OTP RESPONSE:
+[02:47:05.510] Browser LOG     Status: 200
+[02:47:05.510] Browser LOG     Response JSON: {"data":null,"error":{"code":"OTP_EXPIRED","message":"OTP has expired"},"success":false}
+[02:47:05.510] Browser LOG     ❌ ERROR: {"data":null,"error":{"code":"OTP_EXPIRED","message":"OTP has expired"},"success":false}
+[02:51:26.216] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:51:26.429] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:51:26.429] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/verify-otp","route":"/verify-otp"}
+[02:51:26.429] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp?email=tisha.parmar23@spit.ac.in&mode=reset color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp?email=tisha.parmar23@spit.ac.in&mode=reset","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808660249}
+[02:51:30.314] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/forgot-password color: rgb(120, 120, 120) color: inherit {"dp":"/forgot-password","o":"http://localhost:3000/forgot-password","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808664124}
+[02:51:46.624] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp?email=tisha.parmar23@spit.ac.in&mode=reset color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp?email=tisha.parmar23@spit.ac.in&mode=reset","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808680435}
+[02:51:58.941] Browser LOG     ⬆️ VERIFY OTP REQUEST
+[02:51:58.941] Browser LOG     {"email":"tisha.parmar23@spit.ac.in","otp":"015895","url":"http://localhost:8000/auth/verify-otp"}
+[02:51:59.330] Browser LOG     ⬇️ VERIFY OTP RESPONSE:
+[02:51:59.330] Browser LOG     Status: 200
+[02:51:59.330] Browser LOG     Response JSON: {"data":{"reset_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjOWZhZGY4Mi1hOTUyLTQ2YmMtYTdmNS0zYjY1MTg0YWU5ZGUiLCJwdXJwb3NlIjoiUkVTRVRfUEFTU1dPUkQiLCJleHAiOjE3NjM4MDk1OTMsImlhdCI6MTc2MzgwODY5M30.XpG3jdaKj77G3nFWdzA673u9CdcJIh3da3Hdmcu-Xkw"},"error":null,"success":true}
+[02:51:59.330] Browser LOG     🔑 Extracted reset_token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjOWZhZGY4Mi1hOTUyLTQ2YmMtYTdmNS0zYjY1MTg0YWU5ZGUiLCJwdXJwb3NlIjoiUkVTRVRfUEFTU1dPUkQiLCJleHAiOjE3NjM4MDk1OTMsImlhdCI6MTc2MzgwODY5M30.XpG3jdaKj77G3nFWdzA673u9CdcJIh3da3Hdmcu-Xkw
+[02:51:59.330] Browser LOG     ➡️ Redirecting to /reset-password?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjOWZhZGY4Mi1hOTUyLTQ2YmMtYTdmNS0zYjY1MTg0YWU5ZGUiLCJwdXJwb3NlIjoiUkVTRVRfUEFTU1dPUkQiLCJleHAiOjE3NjM4MDk1OTMsImlhdCI6MTc2MzgwODY5M30.XpG3jdaKj77G3nFWdzA673u9CdcJIh3da3Hdmcu-Xkw&email=tisha.parmar23@spit.ac.in
+[02:52:00.324] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/reset-password?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjOWZhZGY4Mi1hOTUyLTQ2YmMtYTdmNS0zYjY1MTg0YWU5ZGUiLCJwdXJwb3NlIjoiUkVTRVRfUEFTU1dPUkQiLCJleHAiOjE3NjM4MDk1OTMsImlhdCI6MTc2MzgwODY5M30.XpG3jdaKj77G3nFWdzA673u9CdcJIh3da3Hdmcu-Xkw&email=tisha.parmar23@spit.ac.in color: rgb(120, 120, 120) color: inherit {"dp":"/reset-password","o":"http://localhost:3000/reset-password?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjOWZhZGY4Mi1hOTUyLTQ2YmMtYTdmNS0zYjY1MTg0YWU5ZGUiLCJwdXJwb3NlIjoiUkVTRVRfUEFTU1dPUkQiLCJleHAiOjE3NjM4MDk1OTMsImlhdCI6MTc2MzgwODY5M30.XpG3jdaKj77G3nFWdzA673u9CdcJIh3da3Hdmcu-Xkw&email=tisha.parmar23@spit.ac.in","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808694143}
+[02:52:07.184] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808701004}
+[02:52:29.293] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/reset-password?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjOWZhZGY4Mi1hOTUyLTQ2YmMtYTdmNS0zYjY1MTg0YWU5ZGUiLCJwdXJwb3NlIjoiUkVTRVRfUEFTU1dPUkQiLCJleHAiOjE3NjM4MDk1OTMsImlhdCI6MTc2MzgwODY5M30.XpG3jdaKj77G3nFWdzA673u9CdcJIh3da3Hdmcu-Xkw&email=tisha.parmar23@spit.ac.in color: rgb(120, 120, 120) color: inherit {"dp":"/reset-password","o":"http://localhost:3000/reset-password?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjOWZhZGY4Mi1hOTUyLTQ2YmMtYTdmNS0zYjY1MTg0YWU5ZGUiLCJwdXJwb3NlIjoiUkVTRVRfUEFTU1dPUkQiLCJleHAiOjE3NjM4MDk1OTMsImlhdCI6MTc2MzgwODY5M30.XpG3jdaKj77G3nFWdzA673u9CdcJIh3da3Hdmcu-Xkw&email=tisha.parmar23@spit.ac.in","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808723100}
+[02:52:30.581] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp?email=tisha.parmar23@spit.ac.in&mode=reset color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp?email=tisha.parmar23@spit.ac.in&mode=reset","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808724393}
+[02:52:31.243] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/forgot-password color: rgb(120, 120, 120) color: inherit {"dp":"/forgot-password","o":"http://localhost:3000/forgot-password","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808725056}
+[02:52:31.981] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808725788}
+[02:52:33.190] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:52:33.433] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:52:33.433] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/signup","route":"/signup"}
+[02:52:33.433] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/signup color: rgb(120, 120, 120) color: inherit {"dp":"/signup","o":"http://localhost:3000/signup","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808727255}
+[02:52:36.863] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:52:37.110] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:52:37.110] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/login","route":"/login"}
+[02:52:37.110] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808730929}
+[02:52:38.076] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/forgot-password color: rgb(120, 120, 120) color: inherit {"dp":"/forgot-password","o":"http://localhost:3000/forgot-password","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808731881}
+[02:52:39.300] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp?email=tisha.parmar23@spit.ac.in&mode=reset color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp?email=tisha.parmar23@spit.ac.in&mode=reset","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808733106}
+[02:52:40.557] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/reset-password?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjOWZhZGY4Mi1hOTUyLTQ2YmMtYTdmNS0zYjY1MTg0YWU5ZGUiLCJwdXJwb3NlIjoiUkVTRVRfUEFTU1dPUkQiLCJleHAiOjE3NjM4MDk1OTMsImlhdCI6MTc2MzgwODY5M30.XpG3jdaKj77G3nFWdzA673u9CdcJIh3da3Hdmcu-Xkw&email=tisha.parmar23@spit.ac.in color: rgb(120, 120, 120) color: inherit {"dp":"/reset-password","o":"http://localhost:3000/reset-password?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjOWZhZGY4Mi1hOTUyLTQ2YmMtYTdmNS0zYjY1MTg0YWU5ZGUiLCJwdXJwb3NlIjoiUkVTRVRfUEFTU1dPUkQiLCJleHAiOjE3NjM4MDk1OTMsImlhdCI6MTc2MzgwODY5M30.XpG3jdaKj77G3nFWdzA673u9CdcJIh3da3Hdmcu-Xkw&email=tisha.parmar23@spit.ac.in","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808734360}
+[02:52:41.243] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808735048}
+[02:52:48.007] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808741817}
+[02:53:11.446] Browser LOG     ⬆️ VERIFY OTP REQUEST
+[02:53:11.446] Browser LOG     {"email":"","otp":"015895","url":"http://localhost:8000/auth/verify-otp"}
+[02:53:11.772] Browser LOG     ⬇️ VERIFY OTP RESPONSE:
+[02:53:11.773] Browser LOG     Status: 422
+[02:53:11.773] Browser LOG     Response JSON: {"detail":[{"ctx":{"reason":"An email address must have an @-sign."},"input":"","loc":["body","email"],"msg":"value is not a valid email address: An email address must have an @-sign.","type":"value_error"}]}
+[02:53:11.773] Browser LOG     ❌ ERROR: {"detail":[{"ctx":{"reason":"An email address must have an @-sign."},"input":"","loc":["body","email"],"msg":"value is not a valid email address: An email address must have an @-sign.","type":"value_error"}]}
+[02:53:18.745] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808772551}
+[02:53:23.237] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/forgot-password color: rgb(120, 120, 120) color: inherit {"dp":"/forgot-password","o":"http://localhost:3000/forgot-password","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808777051}
+[02:53:35.918] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp?email=tisha.parmar23@spit.ac.in&mode=reset color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp?email=tisha.parmar23@spit.ac.in&mode=reset","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808789735}
+[02:53:46.298] Browser LOG     ⬆️ VERIFY OTP REQUEST
+[02:53:46.298] Browser LOG     {"email":"tisha.parmar23@spit.ac.in","otp":"070012","url":"http://localhost:8000/auth/verify-otp"}
+[02:53:47.090] Browser LOG     ⬇️ VERIFY OTP RESPONSE:
+[02:53:47.090] Browser LOG     Status: 200
+[02:53:47.091] Browser LOG     Response JSON: {"data":{"reset_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjOWZhZGY4Mi1hOTUyLTQ2YmMtYTdmNS0zYjY1MTg0YWU5ZGUiLCJwdXJwb3NlIjoiUkVTRVRfUEFTU1dPUkQiLCJleHAiOjE3NjM4MDk3MDAsImlhdCI6MTc2MzgwODgwMH0.QQUGg0EHr6EAR296x-aQmu72l7rAIH0TaYwkGhiYTBI"},"error":null,"success":true}
+[02:53:47.091] Browser LOG     🔑 Extracted reset_token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjOWZhZGY4Mi1hOTUyLTQ2YmMtYTdmNS0zYjY1MTg0YWU5ZGUiLCJwdXJwb3NlIjoiUkVTRVRfUEFTU1dPUkQiLCJleHAiOjE3NjM4MDk3MDAsImlhdCI6MTc2MzgwODgwMH0.QQUGg0EHr6EAR296x-aQmu72l7rAIH0TaYwkGhiYTBI
+[02:53:47.091] Browser LOG     ➡️ Redirecting to /reset-password?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjOWZhZGY4Mi1hOTUyLTQ2YmMtYTdmNS0zYjY1MTg0YWU5ZGUiLCJwdXJwb3NlIjoiUkVTRVRfUEFTU1dPUkQiLCJleHAiOjE3NjM4MDk3MDAsImlhdCI6MTc2MzgwODgwMH0.QQUGg0EHr6EAR296x-aQmu72l7rAIH0TaYwkGhiYTBI&email=tisha.parmar23@spit.ac.in
+[02:53:47.091] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/reset-password?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjOWZhZGY4Mi1hOTUyLTQ2YmMtYTdmNS0zYjY1MTg0YWU5ZGUiLCJwdXJwb3NlIjoiUkVTRVRfUEFTU1dPUkQiLCJleHAiOjE3NjM4MDk3MDAsImlhdCI6MTc2MzgwODgwMH0.QQUGg0EHr6EAR296x-aQmu72l7rAIH0TaYwkGhiYTBI&email=tisha.parmar23@spit.ac.in color: rgb(120, 120, 120) color: inherit {"dp":"/reset-password","o":"http://localhost:3000/reset-password?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjOWZhZGY4Mi1hOTUyLTQ2YmMtYTdmNS0zYjY1MTg0YWU5ZGUiLCJwdXJwb3NlIjoiUkVTRVRfUEFTU1dPUkQiLCJleHAiOjE3NjM4MDk3MDAsImlhdCI6MTc2MzgwODgwMH0.QQUGg0EHr6EAR296x-aQmu72l7rAIH0TaYwkGhiYTBI&email=tisha.parmar23@spit.ac.in","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808800910}
+[02:53:52.002] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808805816}
+[02:53:59.224] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:53:59.224] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:53:59.224] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:53:59.224] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:53:59.224] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:53:59.224] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:53:59.224] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:53:59.224] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:53:59.224] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:53:59.224] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:53:59.224] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:53:59.224] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:53:59.224] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:53:59.224] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:53:59.224] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808812621}
+[02:54:14.612] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/scan color: rgb(120, 120, 120) color: inherit {"dp":"/scan","o":"http://localhost:3000/scan","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808828417}
+[02:54:27.407] Browser ERROR   Failed to access camera {}
+[02:55:08.698] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:55:08.698] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:55:08.698] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:55:08.698] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:55:08.698] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:55:08.698] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:55:08.698] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:55:08.698] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:55:08.698] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:55:08.698] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:55:08.698] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:55:08.698] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:55:08.698] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:55:08.698] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:55:08.698] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808882394}
+[02:55:16.110] Server  ERROR   C:\Users\Mahi\Downloads\odoo\odoo_2025\frontend\.next\dev\server\chunks\ssr\node_modules_next_dist_3b4d20e1._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[02:55:16.111] Server  ERROR   C:\Users\Mahi\Downloads\odoo\odoo_2025\frontend\.next\dev\server\chunks\ssr\[root-of-the-server]__2bb0d591._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[02:55:16.113] Server  WARN    Error: Route "/receipts/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[02:55:16.335] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/receipts/new color: rgb(120, 120, 120) color: inherit {"dp":"/receipts/[id]","o":"http://localhost:3000/receipts/new","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808890147}
+[02:55:20.426] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/deliveries color: rgb(120, 120, 120) color: inherit {"dp":"/deliveries","o":"http://localhost:3000/deliveries","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808894224}
+[02:55:22.443] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/receipts color: rgb(120, 120, 120) color: inherit {"dp":"/receipts","o":"http://localhost:3000/receipts","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808896239}
+[02:55:24.754] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[02:55:24.754] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[02:55:53.820] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[02:55:53.821] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[02:56:25.268] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:56:25.621] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <ClientSegmentRoot Component={function DashboardLayout} slots={{...}} serverProvidedParams={{params:{}, ...}}>
+      <DashboardLayout params={Promise}>
+        <SidebarProvider>
+          <TooltipProvider delayDuration={0}>
+            <TooltipProvider data-slot="tooltip-pr..." delayDuration={0}>
+              <TooltipProviderProvider scope={undefined} isOpenDelayed={true} delayDuration={0} ...>
+                <div data-slot="sidebar-wr..." style={{...}} className="group/side...">
+                  ...
+                    <div data-sidebar="sidebar" data-slot="sidebar-inner" className="bg-sidebar...">
+                      <SidebarHeader>
+                      ...
+                        <Slot data-slot="sidebar-gr..." data-sidebar="group-label" className={"text-sid..."}>
+                          <SlotClone data-slot="sidebar-gr..." data-sidebar="group-label" className={"text-sid..."} ...>
+                            <CollapsibleTrigger className={"text-sid..."} data-slot="sidebar-gr..." ...>
+                              <CollapsibleTrigger data-slot="sidebar-gr..." className={"text-sid..."} ...>
+                                <Primitive.button type="button" aria-controls="radix-_R_1..." aria-expanded={true} ...>
+                                  <button
+                                    type="button"
+                                    aria-controls="radix-_R_156itmlb_"
+                                    aria-expanded={true}
+                                    data-state="open"
+                                    data-disabled={undefined}
+                                    disabled={undefined}
+                                    data-slot="sidebar-group-label"
+                                    className={"text-sidebar-foreground/70 ring-sidebar-ring flex h-8 shrink-0 items-..."}
+                                    data-sidebar="group-label"
+                                    onClick={function handleEvent}
+                                    ref={null}
+-                                   fdprocessedid="zmnerj"
+                                  >
+                      ...
+                        <SidebarMenu>
+                          <ul data-slot="sidebar-menu" data-sidebar="menu" className="flex w-ful...">
+                            <SidebarMenuItem>
+                              <li data-slot="sidebar-me..." data-sidebar="menu-item" className="group/menu...">
+                                <SidebarMenuButton size="lg" className="w-full rou...">
+                                  <button
+                                    data-slot="sidebar-menu-button"
+                                    data-sidebar="menu-button"
+                                    data-size="lg"
+                                    data-active={false}
+                                    className={"peer/menu-button flex items-center gap-2 overflow-hidden p-2 text-lef..."}
+-                                   fdprocessedid="t3pa6a"
+                                  >
+                  <SidebarInset className="bg-muted/10">
+                    <main data-slot="sidebar-inset" className="relative f...">
+                      <AppHeader onQRScan={function onQRScan}>
+                        <header className="sticky top...">
+                          <div className="flex items...">
+                            <SidebarTrigger className="hover:bg-a...">
+                              <Button data-sidebar="trigger" data-slot="sidebar-tr..." variant="ghost" size="icon" ...>
+                                <button
+                                  data-slot="sidebar-trigger"
+                                  className={"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded..."}
+                                  data-sidebar="trigger"
+                                  onClick={function onClick}
+-                                 fdprocessedid="cqvpw"
+                                >
+                            ...
+                          <div className="ml-auto fl...">
+                            <div>
+                            <Button variant="outline" size="icon" onClick={function onQRScan} className="h-9 w-9 ro...">
+                              <button
+                                data-slot="button"
+                                className={"inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm f..."}
+                                onClick={function onQRScan}
+-                               fdprocessedid="14i79i"
+                              >
+                            ...
+                              <Slot type="button" id="radix-_R_s..." aria-haspopup="menu" aria-expanded={false} ...>
+                                <SlotClone type="button" id="radix-_R_s..." aria-haspopup="menu" aria-expanded={false} ...>
+                                  <Button variant="ghost" size="icon" className="relative h..." type="button" ...>
+                                    <button
+                                      data-slot="dropdown-menu-trigger"
+                                      className={"inline-flex items-center justify-center gap-2 whitespace-nowrap tex..."}
+                                      type="button"
+                                      id="radix-_R_sqitmlb_"
+                                      aria-haspopup="menu"
+                                      aria-expanded={false}
+                                      aria-controls={undefined}
+                                      data-state="closed"
+                                      data-disabled={undefined}
+                                      disabled={false}
+                                      onPointerDown={function handleEvent}
+                                      onKeyDown={function handleEvent}
+                                      ref={function}
+-                                     fdprocessedid="ve1l5i"
+                                    >
+                            <Button variant="ghost" size="icon" onClick={function onClick} className="h-9 w-9 ro...">
+                              <button
+                                data-slot="button"
+                                className={"inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm f..."}
+                                onClick={function onClick}
+-                               fdprocessedid="2rm25"
+                              >
+                      ...
+                        <div className="flex flex-..." style={{opacity:0, ...}} ref={function useMotionRef.useCallback}>
+                          <PageHeader title="Receipts" description="Manage inc..." actions={<Button>}>
+                            <div className="flex flex-...">
+                              <div>
+                              <div className="flex flex-...">
+                                <Button onClick={function onClick} className="h-10 shado...">
+                                  <button
+                                    data-slot="button"
+                                    className={"inline-flex items-center justify-center gap-2 whitespace-nowrap round..."}
+                                    onClick={function onClick}
+-                                   fdprocessedid="fra0sg"
+                                  >
+                          ...
+                            <div className="w-full">
+                              <div className="flex items...">
+                                <div className="relative f...">
+                                  <Search>
+                                  <Input placeholder="Search rec..." value="" onChange={function onChange} ...>
+                                    <input
+                                      type={undefined}
+                                      data-slot="input"
+                                      className="file:text-foreground placeholder:text-muted-foreground selection:bg-p..."
+                                      placeholder="Search receipts..."
+                                      value=""
+                                      onChange={function onChange}
+-                                     fdprocessedid="y34iq"
+                                    >
+                                ...
+                                  <Slot type="button" aria-haspopup="dialog" aria-expanded={false} ...>
+                                    <SlotClone type="button" aria-haspopup="dialog" aria-expanded={false} ...>
+                                      <Button variant="outline" className="ml-auto bg..." type="button" ...>
+                                        <button
+                                          data-slot="sheet-trigger"
+                                          className={"inline-flex items-center justify-center gap-2 whitespace-nowrap..."}
+                                          type="button"
+                                          aria-haspopup="dialog"
+                                          aria-expanded={false}
+                                          aria-controls="radix-_R_4qinebnaitmlb_"
+                                          data-state="closed"
+                                          onClick={function handleEvent}
+                                          ref={function}
+-                                         fdprocessedid="sp37u"
+                                        >
+                                ...
+                                  <Slot type="button" id="radix-_R_6..." aria-haspopup="menu" aria-expanded={false} ...>
+                                    <SlotClone type="button" id="radix-_R_6..." aria-haspopup="menu" ...>
+                                      <Button variant="outline" className="ml-auto bg..." type="button" ...>
+                                        <button
+                                          data-slot="dropdown-menu-trigger"
+                                          className={"inline-flex items-center justify-center gap-2 whitespace-nowrap..."}
+                                          type="button"
+                                          id="radix-_R_6qinebnaitmlb_"
+                                          aria-haspopup="menu"
+                                          aria-expanded={false}
+                                          aria-controls={undefined}
+                                          data-state="closed"
+                                          data-disabled={undefined}
+                                          disabled={false}
+                                          onPointerDown={function handleEvent}
+                                          onKeyDown={function handleEvent}
+                                          ref={function}
+-                                         fdprocessedid="lork99"
+                                        >
+                              ...
+                                <table data-slot="table" className="w-full cap...">
+                                  ...
+                                    <th data-slot="table-head" className={"text-for..."}>
+                                      <header table={{...}} header={{id:"id", ...}} column={{id:"id", ...}}>
+                                        <Button variant="ghost" onClick={function onClick}>
+                                          <button
+                                            data-slot="button"
+                                            className={"inline-flex items-center justify-center gap-2 whitespace-nowr..."}
+                                            onClick={function onClick}
+-                                           fdprocessedid="93torc"
+                                          >
+                                  <TableBody>
+                                    <tbody data-slot="table-body" className={"[&_tr:la..."}>
+                                      ...
+                                        <Slot type="button" id="radix-_R_e..." aria-haspopup="menu" aria-expanded={false} ...>
+                                          <SlotClone type="button" id="radix-_R_e..." aria-haspopup="menu" ...>
+                                            <Button variant="ghost" className="h-8 w-8 p-0" type="button" ...>
+                                              <button
+                                                data-slot="dropdown-menu-trigger"
+                                                className={"inline-flex items-center justify-center gap-2 whitespace-..."}
+                                                type="button"
+                                                id="radix-_R_edainebnaitmlb_"
+                                                aria-haspopup="menu"
+                                                aria-expanded={false}
+                                                aria-controls={undefined}
+                                                data-state="closed"
+                                                data-disabled={undefined}
+                                                disabled={false}
+                                                onPointerDown={function handleEvent}
+                                                onKeyDown={function handleEvent}
+                                                ref={function}
+-                                               fdprocessedid="0ffhuq"
+                                              >
+                                      ...
+                                        <Slot type="button" id="radix-_R_e..." aria-haspopup="menu" aria-expanded={false} ...>
+                                          <SlotClone type="button" id="radix-_R_e..." aria-haspopup="menu" ...>
+                                            <Button variant="ghost" className="h-8 w-8 p-0" type="button" ...>
+                                              <button
+                                                data-slot="dropdown-menu-trigger"
+                                                className={"inline-flex items-center justify-center gap-2 whitespace-..."}
+                                                type="button"
+                                                id="radix-_R_elainebnaitmlb_"
+                                                aria-haspopup="menu"
+                                                aria-expanded={false}
+                                                aria-controls={undefined}
+                                                data-state="closed"
+                                                data-disabled={undefined}
+                                                disabled={false}
+                                                onPointerDown={function handleEvent}
+                                                onKeyDown={function handleEvent}
+                                                ref={function}
+-                                               fdprocessedid="0nw4ma"
+                                              >
+                                      ...
+                                        <Slot type="button" id="radix-_R_e..." aria-haspopup="menu" aria-expanded={false} ...>
+                                          <SlotClone type="button" id="radix-_R_e..." aria-haspopup="menu" ...>
+                                            <Button variant="ghost" className="h-8 w-8 p-0" type="button" ...>
+                                              <button
+                                                data-slot="dropdown-menu-trigger"
+                                                className={"inline-flex items-center justify-center gap-2 whitespace-..."}
+                                                type="button"
+                                                id="radix-_R_etainebnaitmlb_"
+                                                aria-haspopup="menu"
+                                                aria-expanded={false}
+                                                aria-controls={undefined}
+                                                data-state="closed"
+                                                data-disabled={undefined}
+                                                disabled={false}
+                                                onPointerDown={function handleEvent}
+                                                onKeyDown={function handleEvent}
+                                                ref={function}
+-                                               fdprocessedid="w9flh9"
+                                              >
+                                      ...
+                                        <Slot type="button" id="radix-_R_f..." aria-haspopup="menu" aria-expanded={false} ...>
+                                          <SlotClone type="button" id="radix-_R_f..." aria-haspopup="menu" ...>
+                                            <Button variant="ghost" className="h-8 w-8 p-0" type="button" ...>
+                                              <button
+                                                data-slot="dropdown-menu-trigger"
+                                                className={"inline-flex items-center justify-center gap-2 whitespace-..."}
+                                                type="button"
+                                                id="radix-_R_f5ainebnaitmlb_"
+                                                aria-haspopup="menu"
+                                                aria-expanded={false}
+                                                aria-controls={undefined}
+                                                data-state="closed"
+                                                data-disabled={undefined}
+                                                disabled={false}
+                                                onPointerDown={function handleEvent}
+                                                onKeyDown={function handleEvent}
+                                                ref={function}
+-                                               fdprocessedid="mhi8b"
+                                              >
+                                      ...
+                                        <Slot type="button" id="radix-_R_f..." aria-haspopup="menu" aria-expanded={false} ...>
+                                          <SlotClone type="button" id="radix-_R_f..." aria-haspopup="menu" ...>
+                                            <Button variant="ghost" className="h-8 w-8 p-0" type="button" ...>
+                                              <button
+                                                data-slot="dropdown-menu-trigger"
+                                                className={"inline-flex items-center justify-center gap-2 whitespace-..."}
+                                                type="button"
+                                                id="radix-_R_fdainebnaitmlb_"
+                                                aria-haspopup="menu"
+                                                aria-expanded={false}
+                                                aria-controls={undefined}
+                                                data-state="closed"
+                                                data-disabled={undefined}
+                                                disabled={false}
+                                                onPointerDown={function handleEvent}
+                                                onKeyDown={function handleEvent}
+                                                ref={function}
+-                                               fdprocessedid="q16l9x"
+                                              >
+                              ...
+                          ...
+                  ...
+
+[02:56:25.621] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:56:25.621] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/receipts","route":"/receipts"}
+[02:56:25.621] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/receipts color: rgb(120, 120, 120) color: inherit {"dp":"/receipts","o":"http://localhost:3000/receipts","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763808959443}
+[02:57:39.674] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:57:39.674] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:57:39.674] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:57:39.674] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:57:39.674] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:57:39.674] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:57:39.674] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:57:39.674] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:57:39.674] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:57:39.674] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:57:39.674] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:57:39.674] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:57:39.674] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:57:39.674] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:57:39.674] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763809033252}
+[02:57:41.340] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/receipts color: rgb(120, 120, 120) color: inherit {"dp":"/receipts","o":"http://localhost:3000/receipts","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763809035139}
+[02:57:44.673] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/deliveries color: rgb(120, 120, 120) color: inherit {"dp":"/deliveries","o":"http://localhost:3000/deliveries","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763809038460}
+[02:57:46.342] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[02:57:46.342] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[02:58:06.152] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/transfers color: rgb(120, 120, 120) color: inherit {"dp":"/transfers","o":"http://localhost:3000/transfers","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763809059950}
+[02:58:08.429] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/adjustments color: rgb(120, 120, 120) color: inherit {"dp":"/adjustments","o":"http://localhost:3000/adjustments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763809062238}
+[02:58:15.472] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/products color: rgb(120, 120, 120) color: inherit {"dp":"/products","o":"http://localhost:3000/products","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763809069259}
+[02:58:18.031] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[02:58:18.031] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[02:58:28.954] Browser ERROR   Received NaN for the `%s` attribute. If this is expected, cast the value to a string. value
+[02:58:45.961] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/stock color: rgb(120, 120, 120) color: inherit {"dp":"/stock","o":"http://localhost:3000/stock","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763809099775}
+[02:58:52.921] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/move-history color: rgb(120, 120, 120) color: inherit {"dp":"/move-history","o":"http://localhost:3000/move-history","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763809106734}
+[02:58:57.690] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/settings/warehouses color: rgb(120, 120, 120) color: inherit {"dp":"/settings/warehouses","o":"http://localhost:3000/settings/warehouses","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763809111511}
+[02:59:00.092] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[02:59:00.092] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[02:59:25.153] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/settings/locations color: rgb(120, 120, 120) color: inherit {"dp":"/settings/locations","o":"http://localhost:3000/settings/locations","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763809138969}
+[02:59:29.029] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[02:59:29.029] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[02:59:55.243] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/settings/categories color: rgb(120, 120, 120) color: inherit {"dp":"/settings/categories","o":"http://localhost:3000/settings/categories","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763809169057}
+[02:59:57.541] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[02:59:57.542] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[03:00:26.042] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/adjustments color: rgb(120, 120, 120) color: inherit {"dp":"/adjustments","o":"http://localhost:3000/adjustments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763809199851}
+[03:00:29.488] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[03:00:29.488] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[03:00:50.942] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/transfers color: rgb(120, 120, 120) color: inherit {"dp":"/transfers","o":"http://localhost:3000/transfers","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763809224736}
+[03:00:52.679] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[03:00:52.679] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[03:01:19.387] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:01:19.387] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:01:19.387] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:01:19.387] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:01:19.387] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:01:19.387] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:01:19.387] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:01:19.387] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:01:19.387] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:01:19.387] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:01:19.387] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:01:19.387] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:01:19.387] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:01:19.387] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:01:19.387] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763809253081}
+[03:01:26.356] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:01:26.356] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:01:28.629] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:01:28.629] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:01:30.789] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:01:30.789] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:01:35.300] Server  ERROR   C:\Users\Mahi\Downloads\odoo\odoo_2025\frontend\.next\dev\server\chunks\ssr\node_modules_next_dist_3b4d20e1._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[03:01:35.302] Server  ERROR   C:\Users\Mahi\Downloads\odoo\odoo_2025\frontend\.next\dev\server\chunks\ssr\[root-of-the-server]__ab052ac6._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[03:01:35.303] Server  WARN    Error: Route "/transfers/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[03:01:35.515] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/transfers/new color: rgb(120, 120, 120) color: inherit {"dp":"/transfers/[id]","o":"http://localhost:3000/transfers/new","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763809269322}
+[03:01:51.983] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/transfers color: rgb(120, 120, 120) color: inherit {"dp":"/transfers","o":"http://localhost:3000/transfers","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763809285782}
+[03:03:01.719] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:01.719] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:01.719] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:01.719] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:01.719] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:01.719] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:01.719] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:01.719] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:01.719] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:01.719] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:01.719] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:01.719] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:01.719] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:01.719] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:01.719] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763809355322}
+[03:03:10.242] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:10.275] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:10.295] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:10.354] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:10.506] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:10.534] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:10.551] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:12.603] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[03:03:13.515] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:13.515] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:13.515] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:13.515] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:13.515] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:13.515] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:13.515] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:13.515] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:13.515] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:13.515] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:13.515] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:13.515] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:13.515] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:13.515] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:03:13.515] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[03:03:13.515] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[03:03:13.515] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763809367323}
+[03:03:15.833] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/scan color: rgb(120, 120, 120) color: inherit {"dp":"/scan","o":"http://localhost:3000/scan","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763809369410}
+[03:03:33.172] Browser LOG     Scanned result: {
+  "type": "product",
+  "id": "demo123"
+}
+[03:04:53.794] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/receipts color: rgb(120, 120, 120) color: inherit {"dp":"/receipts","o":"http://localhost:3000/receipts","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763809467246}
+[03:05:20.694] Server  LOG      ✓ Compiled in 203ms
+[03:07:54.561] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:07:54.562] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:07:54.562] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:07:54.562] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:07:54.562] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:07:54.562] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:07:54.562] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:07:54.562] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:07:54.562] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:07:54.562] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:07:54.562] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:07:54.562] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:07:54.562] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:07:54.562] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:07:54.562] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763809475517}
+[03:08:04.350] Server  LOG      ✓ Compiled in 8.2s
+[03:09:06.896] Server  LOG      ✓ Compiled in 10.9s
+[03:09:26.887] Server  LOG      ✓ Compiled in 9.1s
+[03:09:41.849] Server  LOG      ✓ Compiled in 10.9s
+[03:09:47.627] Server  LOG      ✓ Compiled in 5.6s
+[03:11:08.382] Server  LOG      ✓ Compiled in 660ms
+[03:11:21.820] Server  LOG      ✓ Compiled in 107ms
+[03:11:30.544] Server  LOG      ✓ Compiled in 636ms
+[03:11:37.448] Server  LOG      ✓ Compiled in 535ms
+[03:11:44.354] Server  LOG      ✓ Compiled in 97ms
+[03:11:59.042] Server  LOG      ✓ Compiled in 103ms
+[03:12:09.172] Server  LOG      ✓ Compiled in 109ms
+[03:12:17.674] Server  LOG      ✓ Compiled in 88ms
+[03:12:57.566] Server  LOG      ✓ Compiled in 1214ms
+[03:13:07.327] Server  LOG      ✓ Compiled in 4.3s
+[03:16:16.519] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[03:16:16.732] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[03:16:16.732] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/login","route":"/login"}
+[03:16:16.732] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763810150554}
+[03:16:21.849] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/forgot-password color: rgb(120, 120, 120) color: inherit {"dp":"/forgot-password","o":"http://localhost:3000/forgot-password","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763810155654}
+[03:16:49.054] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp?phone=+9199678166&mode=reset color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp?phone=+9199678166&mode=reset","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763810182864}
+[03:17:22.124] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/forgot-password color: rgb(120, 120, 120) color: inherit {"dp":"/forgot-password","o":"http://localhost:3000/forgot-password","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763810215936}
+[03:17:37.477] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp?phone=9967816658&mode=reset color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp?phone=9967816658&mode=reset","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763810231291}
+[03:19:52.538] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/forgot-password color: rgb(120, 120, 120) color: inherit {"dp":"/forgot-password","o":"http://localhost:3000/forgot-password","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763810366352}
+[03:20:10.606] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp?phone=919967816658&mode=reset color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp?phone=919967816658&mode=reset","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763810384422}
+[03:20:35.918] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/forgot-password color: rgb(120, 120, 120) color: inherit {"dp":"/forgot-password","o":"http://localhost:3000/forgot-password","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763810409733}
+[03:20:53.881] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/verify-otp?phone=+919967816658&mode=reset color: rgb(120, 120, 120) color: inherit {"dp":"/verify-otp","o":"http://localhost:3000/verify-otp?phone=+919967816658&mode=reset","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763810427700}
